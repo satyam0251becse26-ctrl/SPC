@@ -1,0 +1,32 @@
+// Character is Upper case or Lower case
+// Write a program to input a character from user and check whether the given character is in lower case or UPPER case.
+
+// Input Format
+
+// Each test case contains 1 character.
+// Output Format
+
+// Print lower or UPPER as per input.
+// Sample Input
+
+// a
+// Sample Output
+
+// lower
+
+#include <stdio.h>
+#include<ctype.h>
+int main()
+{
+    char a;
+    scanf("%c",&a);
+    if(isupper(a))
+    {
+        printf("UPPER");
+    }
+    else
+    {
+        printf("lower");
+    }
+    return 0;
+}
